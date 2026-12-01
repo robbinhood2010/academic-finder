@@ -67,7 +67,8 @@ EXTRA = [(3, r"electrical (and (computer|electronic) )?engineering|electrical po
          (2, r"universit|college of engineering|faculty of engineering")]
 # trade/industry training posts that share words with teaching jobs
 NOT_ACADEMIC = re.compile(r"installation|apprentic|avionics|aircraft|\bb[12]\b|airbus|driving|fitness|language|\bojt\b"
-                          r"|data cent(er|re)|network infrastructure|technical training|automotive|plumbing|hvac", re.I)
+                          r"|data cent(er|re)|network infrastructure|technical training|training services|fitting"
+                          r"|trainer\b|automotive|plumbing|hvac", re.I)
 
 
 def position_type(title):
